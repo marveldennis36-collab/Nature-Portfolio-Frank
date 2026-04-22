@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "h7eTxWV89XC7U1_VjDWEa"
+uri = "file://artifacts/frank-portfolio/public/images/hero.png"
+type = "image"
+title = "Foggy forest at dawn"
+
+[[generated]]
+id = "SPi_wQwbQGMOmkbcRvkBu"
+uri = "file://artifacts/frank-portfolio/public/images/forest-1.png"
+type = "image"
+title = "Old growth trees moss"
+
+[[generated]]
+id = "iOklMLj64VGkKW0kuXjYG"
+uri = "file://artifacts/frank-portfolio/public/images/forest-2.png"
+type = "image"
+title = "Sunbeams misty trees"
+
+[[generated]]
+id = "CrYhNAJkUNxADWhDPKik-"
+uri = "file://artifacts/frank-portfolio/public/images/mountain-1.png"
+type = "image"
+title = "Moody rocky mountain peak"
+
+[[generated]]
+id = "ywWEagH0cep-bdz1a3XNA"
+uri = "file://artifacts/frank-portfolio/public/images/mountain-2.png"
+type = "image"
+title = "Distant layered ridges haze"
+
+[[generated]]
+id = "z-fvHF0LuYXhOFvKUTJ0n"
+uri = "file://artifacts/frank-portfolio/public/images/water-1.png"
+type = "image"
+title = "Slow river smooth stones"
+
+[[generated]]
+id = "QfZ4748Zs0rovzEJ7L6lK"
+uri = "file://artifacts/frank-portfolio/public/images/water-2.png"
+type = "image"
+title = "Still lake reflecting sky"
+
+[[generated]]
+id = "l67Pgjiyskns-s6l8QMXw"
+uri = "file://artifacts/frank-portfolio/public/images/detail-1.png"
+type = "image"
+title = "Macro frost on leaf"
+
+[[generated]]
+id = "KBoncCvMX7G1aMLnUq7bw"
+uri = "file://artifacts/frank-portfolio/public/images/detail-2.png"
+type = "image"
+title = "Weathered bark texture"
+
+[[generated]]
+id = "em0baS_WyrU8rZ2nx7pFd"
+uri = "file://artifacts/frank-portfolio/public/images/wildlife-1.png"
+type = "image"
+title = "Bird silhouette morning light"
